@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مساعد الفانتزي</title>
+<style>
+  :root { --bg:#0f1220; --card:#1a1f36; --text:#eef0f8; --mute:#9aa3c4; --ok:#3ddc97; --warn:#ffb84d; --bad:#ff6b6b; --acc:#7c8cff; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:16px; background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; line-height:1.6; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 22px 0 10px; }
+  .mute { color: var(--mute); font-size: 13px; }
+  .card { background: var(--card); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+  .row { display:flex; justify-content:space-between; gap:12px; align-items:center; }
+  .big { font-size: 20px; font-weight: 700; }
+  .tag { display:inline-block; font-size:12px; padding:1px 8px; border-radius:99px; background:#2a3157; color:var(--mute); margin-inline-start:6px; }
+  .gain { color: var(--ok); font-weight:700; }
+  .bad { color: var(--bad); }
+  .pill-c { background: var(--acc); color:#fff; }
+  ul { margin: 6px 0 0; padding-inline-start: 18px; color: var(--mute); font-size: 13px; }
+  #err { color: var(--bad); }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">مساعد الفانتزي</h1>
+  <div class="mute" id="meta">جاري التحميل…</div>
+  <div id="err"></div>
+
+  <h2>الكابتن المقترح</h2>
+  <div id="captain"></div>
+
+  <h2>اقتراحات التبديل</h2>
+  <div id="sugg"></div>
+
+  <h2>تشكيلتك</h2>
+  <div id="squad"></div>
+
+  <h2>أفضل اللاعبين حسب المركز</h2>
+  <div id="top"></div>
+
+  <h2>ملاحظات</h2>
+  <div class="card mute" id="notes"></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const li = a => a && a.length ? '<ul>' + a.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '';
+
+fetch('data.json?_=' + Date.now()).then(r => r.json()).then(d => {
+  $('title').textContent = d.team;
+  $('meta').textContent = `الجولة القادمة ${d.next_gw} · الرصيد £${d.bank}m · النقاط ${d.overall_points} · الترتيب ${Number(d.overall_rank).toLocaleString('en')} · آخر تحديث ${new Date(d.updated).toLocaleString('ar-KW')}`;
+
+  $('captain').innerHTML = `<div class="card"><div class="row"><span class="big">${esc(d.captain.name)}</span><span>توقع ${d.captain.score}</span></div>${li(d.captain.why)}<div class="mute">نائب الكابتن: ${esc(d.vice.name)}</div></div>`;
+
+  $('sugg').innerHTML = d.suggestions.length ? d.suggestions.map(s =>
+    `<div class="card"><div class="row"><span>${esc(s.out)} ← <b>${esc(s.in)}</b><span class="tag">${s.pos}</span></span><span class="gain">+${s.gain}</span></div>${li(s.why)}<div class="mute">سعر الداخل £${s.price_in}m</div></div>`
+  ).join('') : '<div class="card mute">لا يوجد تبديل واضح يستحق، خلك على تشكيلتك.</div>';
+
+  $('squad').innerHTML = d.squad.map(p =>
+    `<div class="card" style="${p.starter ? '' : 'opacity:.7'}"><div class="row"><span><b>${esc(p.name)}</b><span class="tag">${p.pos} · ${p.team}</span>${p.is_captain ? '<span class="tag pill-c">C</span>' : ''}${p.is_vice ? '<span class="tag">V</span>' : ''}${p.starter ? '' : '<span class="tag">دكة</span>'}</span><span>${p.score}</span></div>${li(p.reasons)}</div>`
+  ).join('');
+
+  $('top').innerHTML = Object.entries(d.top_by_position).map(([pos, list]) =>
+    `<div class="card"><b>${pos}</b><ul>${list.map(c => `<li>${esc(c.name)} (${c.team}) £${c.price}m · توقع ${c.score} · ملكية ${c.own}%</li>`).join('')}</ul></div>`
+  ).join('');
+
+  $('notes').innerHTML = d.notes.map(esc).join('<br>');
+}).catch(e => { $('err').textContent = 'تعذر تحميل data.json: شغّل analyze.py أولًا (أو انتظر تشغيل GitHub Actions).'; $('meta').textContent = ''; });
+</script>
+</body>
+</html>
