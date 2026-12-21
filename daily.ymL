@@ -1,0 +1,29 @@
+name: Daily FPL analysis
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # كل يوم 5 الصبح UTC (= 8 الصبح بتوقيت الكويت)
+  workflow_dispatch:       # تقدر تشغله يدويًا من تبويب Actions
+
+permissions:
+  contents: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run analysis
+        env:
+          FPL_TEAM_ID: "10117108"
+        run: python analyze.py
+      - name: Commit results
+        run: |
+          git config user.name "fpl-bot"
+          git config user.email "fpl-bot@users.noreply.github.com"
+          git add data.json predictions.json
+          git diff --staged --quiet || git commit -m "Daily update"
+          git push
