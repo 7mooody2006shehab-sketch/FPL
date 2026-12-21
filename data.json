@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T00:55:48.723739+00:00",
+  "updated": "2026-12-21T05:53:54.592129+00:00",
   "team": "abo_ hamza",
   "next_gw": 17,
   "bank": 5.7,
   "overall_points": 851,
-  "overall_rank": 5180021,
+  "overall_rank": 5180019,
   "captain": {
     "name": "Haaland",
     "score": 23.52,
@@ -143,7 +143,7 @@
       "team": "BOU",
       "pos": "MID",
       "price": 6.9,
-      "own": 36.8,
+      "own": 36.7,
       "score": 15.25,
       "reasons": [
         "صعوبة المباريات القادمة 2.7/5",
@@ -178,7 +178,7 @@
       "team": "BOU",
       "pos": "FWD",
       "price": 6.8,
-      "own": 32.0,
+      "own": 31.9,
       "score": 12.54,
       "reasons": [
         "صعوبة المباريات القادمة 2.7/5"
@@ -593,7 +593,7 @@
         "team": "LEE",
         "pos": "FWD",
         "price": 6.5,
-        "own": 27.8,
+        "own": 27.9,
         "score": 21.81,
         "reasons": [
           "صعوبة المباريات القادمة 3.0/5",
