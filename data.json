@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T05:42:53.543858+00:00",
+  "updated": "2026-12-24T05:44:45.047285+00:00",
   "team": "abo_ hamza",
   "next_gw": 17,
   "bank": 5.7,
   "overall_points": 851,
-  "overall_rank": 5369417,
+  "overall_rank": 5369408,
   "captain": {
     "name": "Haaland",
     "score": 25.83,
@@ -15,7 +15,7 @@
   },
   "vice": {
     "name": "O.Dango",
-    "score": 21.25
+    "score": 23.18
   },
   "squad": [
     {
@@ -41,8 +41,8 @@
       "team": "BRE",
       "pos": "MID",
       "price": 6.4,
-      "own": 4.2,
-      "score": 21.25,
+      "own": 4.5,
+      "score": 23.18,
       "reasons": [
         "صعوبة المباريات القادمة 2.0/5"
       ],
@@ -77,7 +77,7 @@
       "team": "BHA",
       "pos": "GK",
       "price": 5.0,
-      "own": 28.6,
+      "own": 28.7,
       "score": 19.87,
       "reasons": [
         "صعوبة المباريات القادمة 2.3/5"
@@ -93,7 +93,7 @@
       "team": "BHA",
       "pos": "DEF",
       "price": 5.8,
-      "own": 55.0,
+      "own": 55.1,
       "score": 18.94,
       "reasons": [
         "صعوبة المباريات القادمة 2.3/5",
@@ -126,7 +126,7 @@
       "team": "LEE",
       "pos": "DEF",
       "price": 5.5,
-      "own": 15.3,
+      "own": 15.4,
       "score": 16.11,
       "reasons": [
         "صعوبة المباريات القادمة 3.0/5"
@@ -159,7 +159,7 @@
       "team": "BOU",
       "pos": "MID",
       "price": 6.8,
-      "own": 35.0,
+      "own": 34.4,
       "score": 13.78,
       "reasons": [
         "صعوبة المباريات القادمة 2.7/5",
@@ -173,31 +173,12 @@
       "starter": true
     },
     {
-      "id": 223,
-      "name": "Mateta",
-      "team": "CRY",
-      "pos": "FWD",
-      "price": 6.4,
-      "own": 3.3,
-      "score": 11.75,
-      "reasons": [
-        "احتمال المشاركة 75%",
-        "خبر: Thigh injury - 75% chance of playing",
-        "صعوبة المباريات القادمة 3.7/5",
-        "ينفذ الجزاءات"
-      ],
-      "games": 3,
-      "is_captain": false,
-      "is_vice": false,
-      "starter": true
-    },
-    {
       "id": 79,
       "name": "Evanilson",
       "team": "BOU",
       "pos": "FWD",
       "price": 6.7,
-      "own": 30.0,
+      "own": 29.3,
       "score": 11.43,
       "reasons": [
         "صعوبة المباريات القادمة 2.7/5"
@@ -208,12 +189,31 @@
       "starter": true
     },
     {
+      "id": 223,
+      "name": "Mateta",
+      "team": "CRY",
+      "pos": "FWD",
+      "price": 6.4,
+      "own": 3.2,
+      "score": 0.0,
+      "reasons": [
+        "احتمال المشاركة 0%",
+        "خبر: Hamstring injury - Unknown return date",
+        "صعوبة المباريات القادمة 3.7/5",
+        "ينفذ الجزاءات"
+      ],
+      "games": 3,
+      "is_captain": false,
+      "is_vice": false,
+      "starter": true
+    },
+    {
       "id": 453,
       "name": "Barnes",
       "team": "NEW",
       "pos": "MID",
       "price": 6.6,
-      "own": 24.7,
+      "own": 24.8,
       "score": 25.68,
       "reasons": [
         "صعوبة المباريات القادمة 3.3/5",
@@ -248,7 +248,7 @@
       "team": "TOT",
       "pos": "DEF",
       "price": 5.2,
-      "own": 20.1,
+      "own": 19.9,
       "score": 8.11,
       "reasons": [
         "صعوبة المباريات القادمة 4.0/5"
@@ -276,6 +276,17 @@
     }
   ],
   "suggestions": [
+    {
+      "out": "Mateta",
+      "in": "Calvert-Lewin",
+      "pos": "FWD",
+      "price_in": 6.5,
+      "gain": 21.18,
+      "why": [
+        "صعوبة المباريات القادمة 3.0/5",
+        "ينفذ الجزاءات"
+      ]
+    },
     {
       "out": "Wright",
       "in": "Trafford",
@@ -310,17 +321,6 @@
       ]
     },
     {
-      "out": "Mateta",
-      "in": "Calvert-Lewin",
-      "pos": "FWD",
-      "price_in": 6.5,
-      "gain": 9.43,
-      "why": [
-        "صعوبة المباريات القادمة 3.0/5",
-        "ينفذ الجزاءات"
-      ]
-    },
-    {
       "out": "Wirtz",
       "in": "B.Fernandes",
       "pos": "MID",
@@ -341,7 +341,7 @@
         "team": "BHA",
         "pos": "GK",
         "price": 5.0,
-        "own": 28.6,
+        "own": 28.7,
         "score": 19.87,
         "reasons": [
           "صعوبة المباريات القادمة 2.3/5"
@@ -411,7 +411,7 @@
         "team": "BHA",
         "pos": "DEF",
         "price": 5.8,
-        "own": 55.0,
+        "own": 55.1,
         "score": 18.94,
         "reasons": [
           "صعوبة المباريات القادمة 2.3/5",
@@ -472,7 +472,7 @@
         "team": "SUN",
         "pos": "DEF",
         "price": 4.1,
-        "own": 2.5,
+        "own": 2.6,
         "score": 16.29,
         "reasons": [
           "صعوبة المباريات القادمة 3.0/5"
@@ -487,7 +487,7 @@
         "team": "MUN",
         "pos": "MID",
         "price": 11.7,
-        "own": 20.3,
+        "own": 20.5,
         "score": 26.05,
         "reasons": [
           "صعوبة المباريات القادمة 2.7/5",
@@ -503,7 +503,7 @@
         "team": "NEW",
         "pos": "MID",
         "price": 6.6,
-        "own": 24.7,
+        "own": 24.8,
         "score": 25.68,
         "reasons": [
           "صعوبة المباريات القادمة 3.3/5",
@@ -515,26 +515,13 @@
         "starter": false
       },
       {
-        "id": 127,
-        "name": "Gomez",
-        "team": "BHA",
-        "pos": "MID",
-        "price": 5.0,
-        "own": 5.8,
-        "score": 21.71,
-        "reasons": [
-          "صعوبة المباريات القادمة 2.3/5"
-        ],
-        "games": 3
-      },
-      {
         "id": 95,
         "name": "O.Dango",
         "team": "BRE",
         "pos": "MID",
         "price": 6.4,
-        "own": 4.2,
-        "score": 21.25,
+        "own": 4.5,
+        "score": 23.18,
         "reasons": [
           "صعوبة المباريات القادمة 2.0/5"
         ],
@@ -542,6 +529,19 @@
         "is_captain": false,
         "is_vice": false,
         "starter": true
+      },
+      {
+        "id": 127,
+        "name": "Gomez",
+        "team": "BHA",
+        "pos": "MID",
+        "price": 5.1,
+        "own": 6.0,
+        "score": 21.71,
+        "reasons": [
+          "صعوبة المباريات القادمة 2.3/5"
+        ],
+        "games": 3
       },
       {
         "id": 124,
@@ -588,7 +588,7 @@
         "team": "LEE",
         "pos": "FWD",
         "price": 6.5,
-        "own": 28.9,
+        "own": 29.1,
         "score": 21.18,
         "reasons": [
           "صعوبة المباريات القادمة 3.0/5",
@@ -602,7 +602,7 @@
         "team": "ARS",
         "pos": "FWD",
         "price": 7.5,
-        "own": 6.9,
+        "own": 7.0,
         "score": 16.32,
         "reasons": [
           "صعوبة المباريات القادمة 2.0/5"
@@ -615,7 +615,7 @@
         "team": "AVL",
         "pos": "FWD",
         "price": 7.0,
-        "own": 30.5,
+        "own": 30.3,
         "score": 15.48,
         "reasons": [
           "صعوبة المباريات القادمة 3.3/5"
@@ -628,7 +628,7 @@
         "team": "NFO",
         "pos": "FWD",
         "price": 5.3,
-        "own": 1.9,
+        "own": 2.0,
         "score": 13.56,
         "reasons": [
           "صعوبة المباريات القادمة 2.7/5",
