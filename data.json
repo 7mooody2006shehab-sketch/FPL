@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-29T06:19:58.758494+00:00",
+  "updated": "2026-12-30T05:47:24.355654+00:00",
   "team": "abo_ hamza",
-  "next_gw": 18,
+  "next_gw": 19,
   "bank": 3.2,
-  "overall_points": 925,
-  "overall_rank": 4950199,
+  "overall_points": 944,
+  "overall_rank": 4835634,
   "captain": {
     "name": "Haaland",
-    "score": 25.99,
+    "score": 24.57,
     "why": [
-      "صعوبة المباريات القادمة 3.3/5",
+      "صعوبة المباريات القادمة 3.0/5",
       "ينفذ الجزاءات"
     ]
   },
   "vice": {
     "name": "Barnes",
-    "score": 24.33
+    "score": 21.18
   },
   "squad": [
     {
@@ -24,10 +24,10 @@
       "team": "MCI",
       "pos": "FWD",
       "price": 15.9,
-      "own": 79.2,
-      "score": 25.99,
+      "own": 79.3,
+      "score": 24.57,
       "reasons": [
-        "صعوبة المباريات القادمة 3.3/5",
+        "صعوبة المباريات القادمة 3.0/5",
         "ينفذ الجزاءات"
       ],
       "games": 3,
@@ -41,11 +41,31 @@
       "team": "NEW",
       "pos": "MID",
       "price": 6.7,
-      "own": 28.0,
-      "score": 24.33,
+      "own": 28.7,
+      "score": 21.18,
       "reasons": [
         "صعوبة المباريات القادمة 3.0/5",
         "ينفذ الجزاءات"
+      ],
+      "games": 3,
+      "is_captain": false,
+      "is_vice": false,
+      "starter": true
+    },
+    {
+      "id": 124,
+      "name": "Groß",
+      "team": "BHA",
+      "pos": "MID",
+      "price": 6.4,
+      "own": 49.8,
+      "score": 19.0,
+      "reasons": [
+        "صعوبة المباريات القادمة 3.0/5",
+        "ينفذ الجزاءات",
+        "ينفذ الركنيات",
+        "ينفذ المخالفات المباشرة",
+        "4 بطاقات صفراء - خطر إيقاف"
       ],
       "games": 3,
       "is_captain": false,
@@ -57,11 +77,11 @@
       "name": "De Cuyper",
       "team": "BHA",
       "pos": "DEF",
-      "price": 5.8,
-      "own": 56.3,
-      "score": 19.72,
+      "price": 5.9,
+      "own": 56.8,
+      "score": 18.52,
       "reasons": [
-        "صعوبة المباريات القادمة 2.7/5",
+        "صعوبة المباريات القادمة 3.0/5",
         "4 بطاقات صفراء - خطر إيقاف"
       ],
       "games": 3,
@@ -75,10 +95,10 @@
       "team": "BHA",
       "pos": "GK",
       "price": 5.0,
-      "own": 29.1,
-      "score": 19.28,
+      "own": 29.5,
+      "score": 18.18,
       "reasons": [
-        "صعوبة المباريات القادمة 2.7/5"
+        "صعوبة المباريات القادمة 3.0/5"
       ],
       "games": 3,
       "is_captain": false,
@@ -86,16 +106,102 @@
       "starter": true
     },
     {
-      "id": 124,
-      "name": "Groß",
-      "team": "BHA",
-      "pos": "MID",
-      "price": 6.4,
-      "own": 49.3,
-      "score": 19.0,
+      "id": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "pos": "DEF",
+      "price": 5.3,
+      "own": 18.8,
+      "score": 13.41,
       "reasons": [
-        "صعوبة المباريات القادمة 2.7/5",
+        "صعوبة المباريات القادمة 3.0/5",
+        "ينفذ الركنيات",
+        "ينفذ المخالفات المباشرة"
+      ],
+      "games": 3,
+      "is_captain": false,
+      "is_vice": false,
+      "starter": true
+    },
+    {
+      "id": 334,
+      "name": "Muharemović",
+      "team": "LEE",
+      "pos": "DEF",
+      "price": 5.5,
+      "own": 16.6,
+      "score": 12.94,
+      "reasons": [
+        "صعوبة المباريات القادمة 3.3/5"
+      ],
+      "games": 3,
+      "is_captain": false,
+      "is_vice": false,
+      "starter": true
+    },
+    {
+      "id": 566,
+      "name": "Silva",
+      "team": "BOU",
+      "pos": "DEF",
+      "price": 5.3,
+      "own": 7.9,
+      "score": 11.83,
+      "reasons": [
+        "صعوبة المباريات القادمة 3.0/5",
+        "4 بطاقات صفراء - خطر إيقاف"
+      ],
+      "games": 3,
+      "is_captain": false,
+      "is_vice": false,
+      "starter": true
+    },
+    {
+      "id": 165,
+      "name": "João Pedro",
+      "team": "CHE",
+      "pos": "FWD",
+      "price": 7.7,
+      "own": 35.5,
+      "score": 10.42,
+      "reasons": [
+        "احتمال المشاركة 75%",
+        "خبر: Knee injury - 75% chance of playing",
+        "صعوبة المباريات القادمة 2.3/5"
+      ],
+      "games": 3,
+      "is_captain": false,
+      "is_vice": false,
+      "starter": true
+    },
+    {
+      "id": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "pos": "FWD",
+      "price": 8.0,
+      "own": 13.0,
+      "score": 9.62,
+      "reasons": [
+        "صعوبة المباريات القادمة 3.7/5",
         "ينفذ الجزاءات",
+        "4 بطاقات صفراء - خطر إيقاف"
+      ],
+      "games": 3,
+      "is_captain": false,
+      "is_vice": true,
+      "starter": true
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "team": "BOU",
+      "pos": "MID",
+      "price": 6.7,
+      "own": 28.0,
+      "score": 9.25,
+      "reasons": [
+        "صعوبة المباريات القادمة 3.0/5",
         "ينفذ الركنيات",
         "ينفذ المخالفات المباشرة",
         "4 بطاقات صفراء - خطر إيقاف"
@@ -110,16 +216,16 @@
       "name": "Wirtz",
       "team": "LIV",
       "pos": "MID",
-      "price": 8.1,
-      "own": 35.1,
-      "score": 15.5,
+      "price": 8.0,
+      "own": 35.0,
+      "score": 13.69,
       "reasons": [
-        "صعوبة المباريات القادمة 2.7/5"
+        "صعوبة المباريات القادمة 2.3/5"
       ],
       "games": 3,
       "is_captain": false,
       "is_vice": false,
-      "starter": true
+      "starter": false
     },
     {
       "id": 95,
@@ -128,67 +234,14 @@
       "pos": "MID",
       "price": 6.4,
       "own": 6.6,
-      "score": 14.61,
+      "score": 11.45,
       "reasons": [
-        "صعوبة المباريات القادمة 3.0/5"
+        "صعوبة المباريات القادمة 3.7/5"
       ],
       "games": 3,
       "is_captain": false,
       "is_vice": false,
-      "starter": true
-    },
-    {
-      "id": 566,
-      "name": "Silva",
-      "team": "BOU",
-      "pos": "DEF",
-      "price": 5.3,
-      "own": 7.8,
-      "score": 13.22,
-      "reasons": [
-        "صعوبة المباريات القادمة 3.0/5",
-        "4 بطاقات صفراء - خطر إيقاف"
-      ],
-      "games": 3,
-      "is_captain": false,
-      "is_vice": false,
-      "starter": true
-    },
-    {
-      "id": 106,
-      "name": "Thiago",
-      "team": "BRE",
-      "pos": "FWD",
-      "price": 7.9,
-      "own": 12.7,
-      "score": 11.89,
-      "reasons": [
-        "صعوبة المباريات القادمة 3.0/5",
-        "ينفذ الجزاءات",
-        "4 بطاقات صفراء - خطر إيقاف"
-      ],
-      "games": 3,
-      "is_captain": false,
-      "is_vice": true,
-      "starter": true
-    },
-    {
-      "id": 165,
-      "name": "João Pedro",
-      "team": "CHE",
-      "pos": "FWD",
-      "price": 7.7,
-      "own": 34.7,
-      "score": 11.36,
-      "reasons": [
-        "احتمال المشاركة 75%",
-        "خبر: Knee injury - 75% chance of playing",
-        "صعوبة المباريات القادمة 2.3/5"
-      ],
-      "games": 3,
-      "is_captain": false,
-      "is_vice": false,
-      "starter": true
+      "starter": false
     },
     {
       "id": 112,
@@ -196,61 +249,8 @@
       "team": "TOT",
       "pos": "DEF",
       "price": 5.1,
-      "own": 19.1,
-      "score": 10.83,
-      "reasons": [
-        "صعوبة المباريات القادمة 3.7/5"
-      ],
-      "games": 3,
-      "is_captain": false,
-      "is_vice": false,
-      "starter": true
-    },
-    {
-      "id": 449,
-      "name": "Hall",
-      "team": "NEW",
-      "pos": "DEF",
-      "price": 5.2,
-      "own": 18.7,
-      "score": 16.77,
-      "reasons": [
-        "صعوبة المباريات القادمة 3.0/5",
-        "ينفذ الركنيات",
-        "ينفذ المخالفات المباشرة"
-      ],
-      "games": 3,
-      "is_captain": false,
-      "is_vice": false,
-      "starter": false
-    },
-    {
-      "id": 68,
-      "name": "Tavernier",
-      "team": "BOU",
-      "pos": "MID",
-      "price": 6.7,
-      "own": 28.9,
-      "score": 12.44,
-      "reasons": [
-        "صعوبة المباريات القادمة 3.0/5",
-        "ينفذ الركنيات",
-        "ينفذ المخالفات المباشرة",
-        "4 بطاقات صفراء - خطر إيقاف"
-      ],
-      "games": 3,
-      "is_captain": false,
-      "is_vice": false,
-      "starter": false
-    },
-    {
-      "id": 334,
-      "name": "Muharemović",
-      "team": "LEE",
-      "pos": "DEF",
-      "price": 5.5,
-      "own": 16.2,
-      "score": 12.34,
+      "own": 19.3,
+      "score": 9.75,
       "reasons": [
         "صعوبة المباريات القادمة 3.3/5"
       ],
@@ -265,10 +265,10 @@
       "team": "AVL",
       "pos": "GK",
       "price": 4.0,
-      "own": 0.4,
+      "own": 0.3,
       "score": 0.0,
       "reasons": [
-        "صعوبة المباريات القادمة 3.3/5"
+        "صعوبة المباريات القادمة 2.7/5"
       ],
       "games": 3,
       "is_captain": false,
@@ -279,22 +279,22 @@
   "suggestions": [
     {
       "out": "Wright",
-      "in": "Tzolakis",
+      "in": "Trafford",
       "pos": "GK",
-      "price_in": 4.7,
-      "gain": 14.76,
+      "price_in": 5.2,
+      "gain": 13.74,
       "why": [
-        "صعوبة المباريات القادمة 3.0/5"
+        "صعوبة المباريات القادمة 3.3/5"
       ]
     },
     {
-      "out": "João Pedro",
-      "in": "N.Jackson",
-      "pos": "FWD",
-      "price_in": 7.0,
-      "gain": 7.17,
+      "out": "Tavernier",
+      "in": "Manzambi",
+      "pos": "MID",
+      "price_in": 6.3,
+      "gain": 8.45,
       "why": [
-        "صعوبة المباريات القادمة 3.3/5"
+        "صعوبة المباريات القادمة 2.7/5"
       ]
     },
     {
@@ -302,29 +302,27 @@
       "in": "N.Jackson",
       "pos": "FWD",
       "price_in": 7.0,
-      "gain": 6.64,
+      "gain": 8.43,
       "why": [
-        "صعوبة المباريات القادمة 3.3/5"
+        "صعوبة المباريات القادمة 2.7/5"
       ]
     },
     {
-      "out": "Tavernier",
-      "in": "Szoboszlai",
-      "pos": "MID",
-      "price_in": 6.9,
-      "gain": 5.86,
+      "out": "João Pedro",
+      "in": "N.Jackson",
+      "pos": "FWD",
+      "price_in": 7.0,
+      "gain": 7.63,
       "why": [
-        "صعوبة المباريات القادمة 2.7/5",
-        "ينفذ الجزاءات",
-        "ينفذ الركنيات"
+        "صعوبة المباريات القادمة 2.7/5"
       ]
     },
     {
       "out": "Van Hecke",
-      "in": "O'Nien",
+      "in": "Elvedi",
       "pos": "DEF",
-      "price_in": 3.9,
-      "gain": 4.33,
+      "price_in": 4.5,
+      "gain": 6.64,
       "why": [
         "صعوبة المباريات القادمة 3.3/5"
       ]
@@ -338,10 +336,10 @@
         "team": "BHA",
         "pos": "GK",
         "price": 5.0,
-        "own": 29.1,
-        "score": 19.28,
+        "own": 29.5,
+        "score": 18.18,
         "reasons": [
-          "صعوبة المباريات القادمة 2.7/5"
+          "صعوبة المباريات القادمة 3.0/5"
         ],
         "games": 3,
         "is_captain": false,
@@ -349,26 +347,26 @@
         "starter": true
       },
       {
-        "id": 572,
-        "name": "Tzolakis",
-        "team": "HUL",
-        "pos": "GK",
-        "price": 4.7,
-        "own": 15.4,
-        "score": 14.76,
-        "reasons": [
-          "صعوبة المباريات القادمة 3.0/5"
-        ],
-        "games": 3
-      },
-      {
         "id": 385,
         "name": "Trafford",
         "team": "LEE",
         "pos": "GK",
         "price": 5.2,
-        "own": 11.6,
-        "score": 13.05,
+        "own": 11.7,
+        "score": 13.74,
+        "reasons": [
+          "صعوبة المباريات القادمة 3.3/5"
+        ],
+        "games": 3
+      },
+      {
+        "id": 572,
+        "name": "Tzolakis",
+        "team": "HUL",
+        "pos": "GK",
+        "price": 4.8,
+        "own": 15.5,
+        "score": 13.57,
         "reasons": [
           "صعوبة المباريات القادمة 3.3/5"
         ],
@@ -381,22 +379,22 @@
         "pos": "GK",
         "price": 5.1,
         "own": 3.7,
-        "score": 12.91,
+        "score": 12.51,
         "reasons": [
-          "صعوبة المباريات القادمة 3.3/5"
+          "صعوبة المباريات القادمة 2.7/5"
         ],
         "games": 3
       },
       {
-        "id": 567,
-        "name": "Horníček",
-        "team": "NEW",
+        "id": 496,
+        "name": "Kinsky",
+        "team": "TOT",
         "pos": "GK",
-        "price": 5.0,
-        "own": 1.2,
-        "score": 11.79,
+        "price": 4.5,
+        "own": 16.3,
+        "score": 10.49,
         "reasons": [
-          "صعوبة المباريات القادمة 3.0/5"
+          "صعوبة المباريات القادمة 3.3/5"
         ],
         "games": 3
       }
@@ -407,11 +405,11 @@
         "name": "De Cuyper",
         "team": "BHA",
         "pos": "DEF",
-        "price": 5.8,
-        "own": 56.3,
-        "score": 19.72,
+        "price": 5.9,
+        "own": 56.8,
+        "score": 18.52,
         "reasons": [
-          "صعوبة المباريات القادمة 2.7/5",
+          "صعوبة المباريات القادمة 3.0/5",
           "4 بطاقات صفراء - خطر إيقاف"
         ],
         "games": 3,
@@ -424,31 +422,26 @@
         "name": "Vuskovic",
         "team": "BHA",
         "pos": "DEF",
-        "price": 5.6,
-        "own": 15.3,
-        "score": 17.89,
+        "price": 5.7,
+        "own": 15.5,
+        "score": 17.91,
         "reasons": [
-          "صعوبة المباريات القادمة 2.7/5"
+          "صعوبة المباريات القادمة 3.0/5"
         ],
         "games": 3
       },
       {
-        "id": 449,
-        "name": "Hall",
-        "team": "NEW",
+        "id": 598,
+        "name": "Elvedi",
+        "team": "LEE",
         "pos": "DEF",
-        "price": 5.2,
-        "own": 18.7,
-        "score": 16.77,
+        "price": 4.5,
+        "own": 1.1,
+        "score": 16.39,
         "reasons": [
-          "صعوبة المباريات القادمة 3.0/5",
-          "ينفذ الركنيات",
-          "ينفذ المخالفات المباشرة"
+          "صعوبة المباريات القادمة 3.3/5"
         ],
-        "games": 3,
-        "is_captain": false,
-        "is_vice": false,
-        "starter": false
+        "games": 3
       },
       {
         "id": 113,
@@ -457,52 +450,36 @@
         "pos": "DEF",
         "price": 4.3,
         "own": 1.4,
-        "score": 15.84,
+        "score": 15.42,
         "reasons": [
-          "صعوبة المباريات القادمة 2.7/5"
+          "صعوبة المباريات القادمة 3.0/5"
         ],
         "games": 3
       },
       {
-        "id": 539,
-        "name": "O'Nien",
+        "id": 534,
+        "name": "Hume",
         "team": "SUN",
         "pos": "DEF",
-        "price": 3.9,
-        "own": 3.3,
-        "score": 15.16,
+        "price": 4.2,
+        "own": 3.6,
+        "score": 13.65,
         "reasons": [
-          "صعوبة المباريات القادمة 3.3/5"
+          "صعوبة المباريات القادمة 3.7/5",
+          "4 بطاقات صفراء - خطر إيقاف"
         ],
         "games": 3
       }
     ],
     "MID": [
       {
-        "id": 426,
-        "name": "B.Fernandes",
-        "team": "MUN",
-        "pos": "MID",
-        "price": 11.7,
-        "own": 22.3,
-        "score": 24.62,
-        "reasons": [
-          "صعوبة المباريات القادمة 3.0/5",
-          "ينفذ الجزاءات",
-          "ينفذ الركنيات",
-          "ينفذ المخالفات المباشرة",
-          "4 بطاقات صفراء - خطر إيقاف"
-        ],
-        "games": 3
-      },
-      {
         "id": 453,
         "name": "Barnes",
         "team": "NEW",
         "pos": "MID",
         "price": 6.7,
-        "own": 28.0,
-        "score": 24.33,
+        "own": 28.7,
+        "score": 21.18,
         "reasons": [
           "صعوبة المباريات القادمة 3.0/5",
           "ينفذ الجزاءات"
@@ -513,15 +490,32 @@
         "starter": true
       },
       {
+        "id": 426,
+        "name": "B.Fernandes",
+        "team": "MUN",
+        "pos": "MID",
+        "price": 11.8,
+        "own": 22.0,
+        "score": 20.73,
+        "reasons": [
+          "صعوبة المباريات القادمة 3.3/5",
+          "ينفذ الجزاءات",
+          "ينفذ الركنيات",
+          "ينفذ المخالفات المباشرة",
+          "4 بطاقات صفراء - خطر إيقاف"
+        ],
+        "games": 3
+      },
+      {
         "id": 124,
         "name": "Groß",
         "team": "BHA",
         "pos": "MID",
         "price": 6.4,
-        "own": 49.3,
+        "own": 49.8,
         "score": 19.0,
         "reasons": [
-          "صعوبة المباريات القادمة 2.7/5",
+          "صعوبة المباريات القادمة 3.0/5",
           "ينفذ الجزاءات",
           "ينفذ الركنيات",
           "ينفذ المخالفات المباشرة",
@@ -538,26 +532,23 @@
         "team": "BHA",
         "pos": "MID",
         "price": 5.1,
-        "own": 7.2,
-        "score": 18.77,
+        "own": 7.5,
+        "score": 17.91,
         "reasons": [
-          "صعوبة المباريات القادمة 2.7/5"
+          "صعوبة المباريات القادمة 3.0/5"
         ],
         "games": 3
       },
       {
-        "id": 368,
-        "name": "Szoboszlai",
-        "team": "LIV",
+        "id": 53,
+        "name": "Manzambi",
+        "team": "AVL",
         "pos": "MID",
-        "price": 6.9,
-        "own": 16.1,
-        "score": 18.3,
+        "price": 6.3,
+        "own": 12.0,
+        "score": 17.7,
         "reasons": [
-          "صعوبة المباريات القادمة 2.7/5",
-          "ينفذ الجزاءات",
-          "ينفذ الركنيات",
-          "ينفذ المخالفات المباشرة"
+          "صعوبة المباريات القادمة 2.7/5"
         ],
         "games": 3
       }
@@ -569,10 +560,10 @@
         "team": "MCI",
         "pos": "FWD",
         "price": 15.9,
-        "own": 79.2,
-        "score": 25.99,
+        "own": 79.3,
+        "score": 24.57,
         "reasons": [
-          "صعوبة المباريات القادمة 3.3/5",
+          "صعوبة المباريات القادمة 3.0/5",
           "ينفذ الجزاءات"
         ],
         "games": 3,
@@ -586,10 +577,10 @@
         "team": "AVL",
         "pos": "FWD",
         "price": 7.0,
-        "own": 29.7,
-        "score": 18.53,
+        "own": 30.1,
+        "score": 18.05,
         "reasons": [
-          "صعوبة المباريات القادمة 3.3/5"
+          "صعوبة المباريات القادمة 2.7/5"
         ],
         "games": 3
       },
@@ -598,25 +589,12 @@
         "name": "Calvert-Lewin",
         "team": "LEE",
         "pos": "FWD",
-        "price": 6.5,
-        "own": 30.6,
-        "score": 17.96,
+        "price": 6.6,
+        "own": 31.5,
+        "score": 18.04,
         "reasons": [
           "صعوبة المباريات القادمة 3.3/5",
           "ينفذ الجزاءات"
-        ],
-        "games": 3
-      },
-      {
-        "id": 26,
-        "name": "Havertz",
-        "team": "ARS",
-        "pos": "FWD",
-        "price": 7.5,
-        "own": 8.2,
-        "score": 17.52,
-        "reasons": [
-          "صعوبة المباريات القادمة 2.3/5"
         ],
         "games": 3
       },
@@ -626,8 +604,21 @@
         "team": "BHA",
         "pos": "FWD",
         "price": 5.4,
-        "own": 5.4,
-        "score": 12.79,
+        "own": 5.5,
+        "score": 15.09,
+        "reasons": [
+          "صعوبة المباريات القادمة 3.0/5"
+        ],
+        "games": 3
+      },
+      {
+        "id": 26,
+        "name": "Havertz",
+        "team": "ARS",
+        "pos": "FWD",
+        "price": 7.6,
+        "own": 8.6,
+        "score": 13.64,
         "reasons": [
           "صعوبة المباريات القادمة 2.7/5"
         ],
